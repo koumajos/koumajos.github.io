@@ -14,7 +14,7 @@ const SITE = {
   email: 'josef.koumar@fit.cvut.cz',
   metrics: {
     publications: 18,
-    citations: 221,
+    citations: 261,
     hIndex: 8,
     i10Index: 4,
     datasets: 10,
